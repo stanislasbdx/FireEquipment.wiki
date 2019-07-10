@@ -1,6 +1,6 @@
 There is our translations :)
 
-##French translation
+## French
 ```
 # SeriousRP | Owner : stan1712 
 Version: VERSION NOT SET PLEASE SET ConfigFix TO true
@@ -35,7 +35,7 @@ Equipment:
     range: 2
 ```
 
-##English translation
+## English
 ```
 # SeriousRP | Owner : stan1712 
 Version: VERSION NOT SET PLEASE SET ConfigFix TO true
