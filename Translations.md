@@ -18,7 +18,7 @@ Core:
     DVersion: "Connaitre la version du plugin"
     DGive: "Permet de se donner un item"
   GiveMsg:
-    Home: "Quel item
+    Home: "Quel item dÃ©sire tu obtenir ?"
     Hose: "Vous avez obtenu une lance Ã incendie"
     Pump: "Vous avez obtenu une pompe"
     Extinguisher: "Vous avez obtenu un extincteur"
